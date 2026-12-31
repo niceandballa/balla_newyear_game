@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ถ้าคุณแน่ อย่าแพ้หลานเรา</title>
+<meta name="claude:search" content="เกมโชว์ครอบครัวคืนปีใหม่สำหรับสองทีม มีเกม 8 หมวด กระดานคะแนน และนับถอยหลังปีใหม่ พิธีกรเปิดขึ้นจอใหญ่แล้วกดเลือกเกม">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<header>
+  <h1>ถ้าคุณแน่ อย่าแพ้หลานเรา</h1>
+  <p id="countdown" aria-live="off"></p>
+</header>
+<section id="score">
+  <div class="team a">
+    <input id="name-a" aria-label="ชื่อทีม A" maxlength="20">
+    <strong id="total-a">0</strong>
+    <div><button data-adj="a:-1">−1</button> <button data-adj="a:1">+1</button></div>
+  </div>
+  <div class="team b">
+    <input id="name-b" aria-label="ชื่อทีม B" maxlength="20">
+    <strong id="total-b">0</strong>
+    <div><button data-adj="b:-1">−1</button> <button data-adj="b:1">+1</button></div>
+  </div>
+</section>
+<main id="view"></main>
+<footer>
+  <button id="full">เต็มจอ</button>
+  <button id="reset">ล้างคะแนน</button>
+</footer>
+<script src="js/store.js"></script>
+<script src="js/games/history-list.js"></script>
+<script src="js/games/history.js"></script>
+<script src="js/games/thai-list.js"></script>
+<script src="js/games/thai.js"></script>
+<script src="js/games/english-list.js"></script>
+<script src="js/games/english.js"></script>
+<script src="js/games/math.js"></script>
+<script src="js/games/science-list.js"></script>
+<script src="js/games/science.js"></script>
+<script src="js/games/tech-list.js"></script>
+<script src="js/games/tech.js"></script>
+<script src="js/games/social-list.js"></script>
+<script src="js/games/social.js"></script>
+<script src="js/games/music-list.js"></script>
+<script src="js/games/music.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
